@@ -1,0 +1,2 @@
+# Qayd
+Accounting app
