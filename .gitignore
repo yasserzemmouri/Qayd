@@ -1,0 +1,30 @@
+# Repo-wide rules. Framework-specific rules live in:
+#   backend/.gitignore   (Spring Boot / Maven)
+#   frontend/.gitignore  (Next.js / Node)
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+
+# Spring local overrides
+application-local.yaml
+application-local.yml
+application-local.properties
+
+# Logs
+*.log
+hs_err_pid*
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
